@@ -9,19 +9,19 @@ export type ReleaseStatus = "building" | "available";
 
 export const release = {
   /** 当前版本号，展示用 */
-  version: "v0.1.2",
+  version: "v0.1.3",
 
   /** building = 开发中（按钮置灰）；available = 可下载 */
   status: "available" as ReleaseStatus,
 
   /** 产物文件名，仅展示 */
-  fileName: "xinchong-win-x64-0.1.2.zip",
+  fileName: "xinchong-win-x64-0.1.3.zip",
 
   /** 文件大小，展示用；发版后填真实值，如 "24.6 MB" */
-  size: "138.7 MB",
+  size: "142.0 MB",
 
   /** 发布日期，展示用；发版后填，如 "2026-11-20" */
-  date: "2026-12-14",
+  date: "2026-12-18",
 
   /** 下载地址：指向产品主仓库的最新 Release */
   url: "https://github.com/kleigsm/xinchong/releases/latest",
@@ -30,7 +30,7 @@ export const release = {
   notesUrl: "https://github.com/kleigsm/xinchong/releases",
 
   /** 本次更新摘要 */
-  notes: "台词发声、控制中心、可访问性、崩溃诊断包、NSIS 安装包",
+  notes: "AI 雪碧图、神经台词语音、控制中心、自定义声音包、图标更新",
 
   /** 系统要求 */
   requires: {
